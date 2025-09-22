@@ -1,0 +1,1 @@
+A stock prediction app with Django Rest Framework, Machine Learning, and React
